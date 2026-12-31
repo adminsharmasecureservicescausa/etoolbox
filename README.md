@@ -1,178 +1,139 @@
 # Web Toolbox
 
-Collection of web developer utilities
+[![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+[![CI](https://github.com/amwebexpert/etoolbox/actions/workflows/ci.yml/badge.svg)](https://github.com/amwebexpert/etoolbox/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-live-222222.svg?style=flat-square&logo=githubpages&logoColor=white)](https://amwebexpert.github.io/etoolbox)
+
+[![React](https://img.shields.io/badge/React-19-61DAFB.svg?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-6.0-blue.svg?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+[![Ant Design](https://img.shields.io/badge/Ant_Design-6-0170FE.svg?style=flat-square&logo=antdesign)](https://ant.design/)
+[![Vite](<https://img.shields.io/badge/Vite_(Rolldown)-7.3-646CFF.svg?style=flat-square&logo=vite>)](https://rolldown.rs/)
+[![Bun](https://img.shields.io/badge/Bun-1.4.4-000000.svg?style=flat-square&logo=bun)](https://bun.sh/)
+[![Vitest](https://img.shields.io/badge/Vitest-5.0-6E9F18.svg?style=flat-square&logo=vitest)](https://vitest.dev/)
+[![Playwright](https://img.shields.io/badge/Playwright-1.64-2EAD33.svg?style=flat-square&logo=playwright)](https://playwright.dev/)
+
+Open source collection of web developer utilities.
+The web application has been deployed and you can use it [just here!](https://amwebexpert.github.io/etoolbox)
 
 <div align="center">
-  <img src="public/icon-512x512.png" width="200" alt="Web Toolbox" />
-  <div>Code author: <a href="mailto:amwebexpert@gmail.com">amwebexpert@gmail.com</a></div>
+  <div>Like the project? Don't forget to give it a ⭐️!</div>
   <div>Icon made by: <a href="https://therealjerrylow.com/">Jerry Low</a></div>
-</div>
-
-<br />
-
-<div align="center"><strong>Web Toolbox</strong></div>
-<div align="center">Collection of web developer utilities</div>
-
-<br />
-
-<div align="center">
-  <sub>Powered by <a href="https://reactjs.org/docs/create-a-new-react-app.html">Create React App</a>.</sub>
 </div>
 
 ## Features
 
-Some screen captures of the implemented features...
+- Ad-Free Experience
+  - Developer utilities with zero advertisements, providing a clean and distraction-free environment
+- Privacy First
+  - All processing happens directly in your browser. No sensitive data is ever sent to external servers, ensuring complete data privacy and security
+- Responsive Design
+  - Mobile-first approach with full support for smartphones, tablets, and desktop devices for a seamless experience across all platforms
+- Industry Best Practices
+  - Serve as an exemplary codebase demonstrating optimal coding patterns, clean architecture, and modern development standards for the industry
 
-<div align="center">
-  <img src="public/screen-captures/JSONFormatter-demo.gif" />
-  <img src="public/screen-captures/ImageEncoder-demo.gif" />
-  <img src="public/screen-captures/RegexTester-demo.gif" />
-  <img src="public/screen-captures/ImageOCR-demo.gif" />
-</div>
+| Desktop                                                                | Mobile                                                                       |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| <img alt="Green theme" src="public/screen-captures/screen-home.png" /> | <img alt="Blue theme" src="public/screen-captures/screen-home-mobile.png" /> |
 
-## Online demo
+## Getting Started
 
-The app has been deployed and you can test it [right here!](https://amwebexpert.github.io/etoolbox). Whenever a feature is only available under `Electron` the UI element will be disabled or a corresponding popup message will be displayed. But most of the time we will try to make the feature available online.
+1. Install dependencies: `bun install`
+2. Start the dev server: `bun start` (http://localhost:5173)
 
-## Windows, Linux and MacOS versions
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for full contributor setup and conventions.
 
-Since most of the features don't need to access desktop capabilities, `Electron` is actually not absolutely required. However, having a desktop application gives nice things like:
+## Development commands
 
-- global OS shortcuts
-- dedicated OS window
-- ability to select exactly where a file will be stored whenever the SPA offers a `Save As...` button
-- etc.
+| Script                        | Description                                                                             |
+| ----------------------------- | --------------------------------------------------------------------------------------- |
+| `bun start`                   | Alias for `bun dev` - starts the development server                                     |
+| `bun dev`                     | Starts Vite development server with hot reload                                          |
+| `bun run build`               | Builds the production application (cleans dist, generates version, compiles TypeScript) |
+| `bun run preview`             | Previews the production build locally (from `dist/`)                                    |
+| `bun run deploy`              | Rebuilds the app and moves output to `docs/` for GitHub Pages deployment                |
+| `bun run test`                | Runs tests with Vitest                                                                  |
+| `bun run test:e2e`            | Runs Playwright e2e tests (Chromium desktop)                                            |
+| `bun run test:e2e:ui`         | Runs e2e tests in Playwright UI mode                                                    |
+| `bun run test:e2e:responsive` | Runs e2e tests on mobile and tablet viewports                                           |
+| `bun run test:e2e:all`        | Runs e2e tests across all Playwright projects                                           |
+| `bun run test:e2e:report`     | Serves the HTML test report (`playwright show-report`)                                  |
+| `bun run lint`                | Runs coding-guide code-quality coaching on the codebase                                 |
+| `bun run lint:ci`             | Runs ESLint on the whole codebase (used in CI)                                          |
+| `bun run lint:package`        | Lints `package.json` (exact versions, via npm-package-json-lint)                        |
+| `bun run lint:unused`         | Detects unused files, exports and dependencies with Knip                                |
+| `bun run habit:hooks`         | Runs coding-guide on files changed vs `main`                                            |
+| `bun run habit:snoozed`       | Lists snoozed coding-guide findings                                                     |
+| `bun run typecheck`           | Runs TypeScript type checking without emitting files                                    |
+| `bun run format`              | Formats code with Prettier                                                              |
+| `bun run format:check`        | Checks code formatting without making changes                                           |
+| `bun run clean:node`          | Removes `node_modules` and `bun.lock` for a fresh install                               |
+| `bun run generate:version`    | Generates version information file                                                      |
+| `bun run generate:api:client` | Generates API client from OpenAPI specification                                         |
+| `bun run security:check`      | Audits all deps for new CVEs vs baseline, fails on high severity (`cve-lite-cli`)       |
+| `bun run postinstall`         | Runs after install: applies patches                                                     |
 
-Again feel free to try out the [online demo](https://amwebexpert.github.io/etoolbox/) before trying to package the `Electron` app for your platform :-) since you will enjoy:
+Playwright starts the Vite dev server automatically via [e2e/playwright.config.ts](./e2e/playwright.config.ts). E2E tests run locally only (not in CI).
 
-- live updates
-- usage as a progressive web app (PWA)
-- or just add bookmark(s) to the specific feature(s) of the app you use the most
+TanStack Devtools source inspector: hold `Shift + Option + Cmd` (mac) / `Shift + Alt + Ctrl` (win/linux) while hovering an element to highlight it and show its source file path.
 
-### Builded desktop releases
+## Dependency patches
 
-The following installers (may be old release in some cases) are available under `releases` folder:
+Patches in `patches/` are applied on install by [patch-package](https://github.com/ds300/patch-package) (`postinstall`).
 
-* Windows: `releases/Web Toolbox Setup <version>.exe`
-* Linux: `releases/Web Toolbox-<version>.AppImage`
-* MacOS: `releases/Web Toolbox-<version>.dmg`
+| Package                      | Why                                                                                                                                                                                                                                                      |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `braces@3.0.3`               | [CVE-2026-93687](https://github.com/advisories/GHSA-vfj7-8cjw-p6xm) (stack-overflow DoS), no fixed release yet ([braces#70](https://github.com/micromatch/braces/issues/70)). Patch backports [braces#88](https://github.com/micromatch/braces/pull/88). |
+| `eslint-plugin-react@7.37.5` | ESLint 10 compatibility (`context.getFilename()` removed). Remove when upstream supports ESLint 10.                                                                                                                                                      |
 
-### Build releases from source
+`cve-lite-cli` matches by version only, so patched findings stay accepted in `.cve-lite/baseline.json` (`security:check` runs with `--ratchet`). Once a fixed release ships: upgrade, delete the patch and its baseline entry. The baseline also accepts findings with no safe upgrade path (`protobufjs@6` and `sharp@0.32` via `@xenova/transformers`, `katex@0.16` via `@milkdown/crepe`).
 
-To build a desktop version just get the source code and run the following command, which will package the installers for all the platforms:
+Vulnerable transitive deps without a parent fix are pinned via `overrides` in `package.json`.
 
-    npm install -g yarn
-    npm install
-    npm run electron:build:all
+## Frameworks & Dependencies
 
-This creates the following installers:
+| Package                                                                                      | Description                                        |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| [React](https://react.dev/)                                                                  | UI library for building component-based interfaces |
+| [TypeScript](https://www.typescriptlang.org/)                                                | Type-safe JavaScript superset                      |
+| [Ant Design](https://ant.design/)                                                            | Enterprise-class UI component library              |
+| [TanStack Router](https://tanstack.com/router)                                               | Type-safe routing for React                        |
+| [TanStack Query](https://tanstack.com/query)                                                 | Async state management and data fetching           |
+| [Zustand](https://zustand-demo.pmnd.rs/)                                                     | Lightweight state management                       |
+| [Immer](https://immerjs.github.io/immer/)                                                    | Immutable state with mutable syntax                |
+| [@lichens-innovation/ts-common](https://www.npmjs.com/package/@lichens-innovation/ts-common) | Shared TypeScript utilities                        |
+| [@uidotdev/usehooks](https://usehooks.com/)                                                  | Collection of React hooks                          |
 
-* Windows: `build/Web Toolbox Setup <version>.exe`
-* Linux: `build/Web Toolbox-<version>.AppImage`
-* MacOS: `build/Web Toolbox-<version>.dmg`
+## Development Tools
 
+| Package                                                                                 | Description                                   |
+| --------------------------------------------------------------------------------------- | --------------------------------------------- |
+| [Vite (Rolldown)](https://rolldown.rs/)                                                 | Next-generation fast build tool               |
+| [Vitest](https://vitest.dev/)                                                           | Unit testing framework                        |
+| [Playwright](https://playwright.dev/)                                                   | End-to-end browser testing                    |
+| [ESLint](https://eslint.org/)                                                           | JavaScript/TypeScript linting                 |
+| [coding-guide](https://github.com/Lichens-Innovation/eslint-plugin-coding-guide#readme) | Code-quality coaching (powers `bun run lint`) |
+| [Knip](https://knip.dev/)                                                               | Unused files, exports and dependencies        |
+| [Prettier](https://prettier.io/)                                                        | Code formatting                               |
+| [Husky](https://typicode.github.io/husky/)                                              | Git hooks management                          |
+| [Commitlint](https://commitlint.js.org/)                                                | Commit message linting                        |
 
-## Project detail
+## Technical Notes
 
-This project is originaly a fork of [React-TypeScript-`Electron` sample with Create React App and `Electron` Builder](https://github.com/yhirose/react-typescript-electron-sample-with-create-react-app-and-electron-builder)
-
-Also bootstrapped with [Create React App](https://github.com/facebook/create-react-app) with `--typescript` option. On the top of it, the following features have been added with relatively small changes:
-
-* TypeScript supports for `Electron` main process source code
-* Hot-reload support for `Electron` app
-* `Electron` Builder support
-
-### Project directory structure
-
-```bash
-my-app/
-├── package.json
-│
-## render process
-├── tsconfig.json
-├── public/
-├── src/
-│
-## main process
-├── electron/
-│   ├── main.ts
-│   └── tsconfig.json
-│
-## build output
-├── build/
-│   ├── index.html
-│   ├── static/
-│   │   ├── css/
-│   │   └── js/
-│   │
-│   └── electron/
-│      └── main.js
-│
-## distribution packges
-└── dist/
-    ├── mac/
-    │   └── my-app.app
-    └── my-app-0.1.0.dmg
-```
-
-### Available Scripts in addition to the existing CRA ones
-
-#### `yarn run electron:dev`
-
-Runs the `Electron` app in the development mode.
-
-The `Electron` app will reload if you make edits in the `electron` directory.<br>
-You will also see any lint errors in the console.
-
-#### `yarn run electron:build`
-
-Builds the `Electron` app package for production to the `dist` folder.
-
-Your `Electron` app is ready to be distributed!
-
-#### `yarn run release`
-
-CHANGELOG generation powered by Conventional Commits. Detail here: https://www.npmjs.com/package/standard-version
-
-## Roadmap (of next features)
-
-- CSV Viewer, see this [nice wrapper for displaying CSV data in a formatted table](https://github.com/phaniteja1/react-csv-viewer/blob/master/src/CsvInterface.js)
-- Code snippets online store with text search capabilities on keywords and programming language type
-- Suggests something or add your pull request!
+- [Technical notes](./documents/TECH_NOTES.md)
 
 ## License
 
-This project is licensed under the MIT license. For more information see `LICENSE.md`.
+This project is licensed under the MIT license. For more information see [`LICENSE`](./LICENSE) file.
 
-## Useful links
+## Contributing & Community Guidelines
 
-* https://github.com/electron/electron/issues/7300
-* https://askubuntu.com/a/935249/990301 (to setup *.AppImage in Ubuntu and make it auto discoverable inside your ~/.local/bin/ folder)
-* https://stackoverflow.com/questions/41551110/unable-to-override-app-name-on-mac-os-electron-menu
-* https://apple.stackexchange.com/a/385074/364767
-* https://www.electron.build/icons
-* https://cloudconvert.com/png-to-icns
-* https://stackoverflow.com/a/8684009/704681
-* https://stackoverflow.com/a/52409047/704681
+We value **technical excellence and human respect equally**. To ensure a welcoming and productive environment for all contributors, please review the following resources:
 
-### react-router-dom
+| Resource                                                                                                                                                       | Description                                                           |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
+| [Code of Conduct](./documents/CODE_OF_CONDUCT.md)                                                                                                              | Our pledge for a respectful, inclusive, and collaborative environment |
+| [Contributing Guide](./CONTRIBUTING.md)                                                                                                                        | How to get started, project conventions, and pull request guidelines  |
+| [Coding Guidelines](https://github.com/amwebexpert/chrome-extensions-collection/blob/master/packages/coding-guide-helper/public/markdowns/table-of-content.md) | Best practices for clean, maintainable, and scalable code             |
 
-* https://medium.com/swlh/defining-nested-routes-with-react-router-8f140e87b360
-
-### Interesting posts this app has been inspired by
-
-* https://omakoleg.gitlab.io/posts/spa-image-base64-react/
-* https://stackoverflow.com/questions/53028778/how-to-show-build-datetime-on-my-react-web-app-using-create-react-app
-
-
-### Spinner
-
-* https://www.npmjs.com/package/react-loading-overlay
-* https://www.npmjs.com/package/react-spinners
-* https://www.davidhu.io/react-spinners/
-
-
-## Authors
-
-- [amwebexpert@gmail.com](https://github.com/amwebexpert)
-  
+Adhering to established coding guidelines is essential for developing efficient, maintainable, and scalable software. These guidelines promote consistency across the codebase, making it easier for teams to collaborate and for new developers to understand existing code.

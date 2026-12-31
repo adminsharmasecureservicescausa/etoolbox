@@ -1,149 +1,62 @@
-# Changelog
-
-All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
-
-## [1.16.0](https://github.com/amwebexpert/etoolbox/compare/v1.15.1...v1.16.0) (2021-11-27)
+# [4.14.0](https://github.com/amwebexpert/etoolbox/compare/v4.13.1...v4.14.0) (2026-11-08)
 
 
 ### Features
 
-* improved color picker with hex opacity value ([c50923b](https://github.com/amwebexpert/etoolbox/commit/c50923b517f9d3e8b1c59f2a05325e99d635165f))
-* improved color picker with hex opacity value ([2f196b5](https://github.com/amwebexpert/etoolbox/commit/2f196b5cefa985873900d02a9c6b757ba49e88c9))
+* **export:** save files with native "Save as" picker ([#181](https://github.com/amwebexpert/etoolbox/issues/181)) ([77118c7](https://github.com/amwebexpert/etoolbox/commit/77118c7f82583771235a7411e799565f1eca1ce8))
+## [4.13.1](https://github.com/amwebexpert/etoolbox/compare/v4.13.0...v4.13.1) (2026-10-22)
 
 
 ### Bug Fixes
 
-* usage of minRows to replace rows ([136105b](https://github.com/amwebexpert/etoolbox/commit/136105b4029bc487e99c5496289936a90effb7fb))
-
-### [1.15.1](https://github.com/amwebexpert/etoolbox/compare/v1.15.0...v1.15.1) (2021-11-27)
-
-## 1.15.0 (2021-11-27)
+* **security:** add cve-lite-cli check with ratchet baseline and fix CVEs ([#176](https://github.com/amwebexpert/etoolbox/issues/176)) ([b5c6dce](https://github.com/amwebexpert/etoolbox/commit/b5c6dceb18157153770d4d19ac4bf9e9068c0834))
+# [4.13.0](https://github.com/amwebexpert/etoolbox/compare/v4.12.0...v4.13.0) (2026-09-20)
 
 
 ### Features
 
-* 1st version of js to json ([6aac1ed](https://github.com/amwebexpert/etoolbox/commit/6aac1edb599b8ee4bbdf5eff0d670fba57d3ff36))
-* 1st version of js to json ([96a737d](https://github.com/amwebexpert/etoolbox/commit/96a737d652d6779dde00dfa00819be367f71f742))
-* ability to flip encoded value ([38255ed](https://github.com/amwebexpert/etoolbox/commit/38255edbdb3a072daa46c230b722cccecbb8654b))
-* added colors family filter ([babed98](https://github.com/amwebexpert/etoolbox/commit/babed9811d42bd7207db059227f8f6d30cbdc3f9))
-* added colors family filter ([5b8a92b](https://github.com/amwebexpert/etoolbox/commit/5b8a92bab963e294ca075a182013ddef89a3e8ce))
-* added epoch + date + time utilities ([02143ef](https://github.com/amwebexpert/etoolbox/commit/02143ef07622bc6801d175aed6335035abb8dbc6))
-* added epoch + date + time utilities ([cd06a9c](https://github.com/amwebexpert/etoolbox/commit/cd06a9c43da3957dd7e9a94e7d92ca72e246805c))
-* added lists filtering pagination ([4d7e4d4](https://github.com/amwebexpert/etoolbox/commit/4d7e4d46f3c79d334c63b41442448b348de0a996))
-* added pagination hook ([52446e5](https://github.com/amwebexpert/etoolbox/commit/52446e591cb1e551aeb122cc4153b592595e6113))
-* added pagination hook ([0c7ed2b](https://github.com/amwebexpert/etoolbox/commit/0c7ed2b5f1ce1a2977e0aa32d90a8a9fe9d8f6ba))
-* added preferences screen ([bfe0c57](https://github.com/amwebexpert/etoolbox/commit/bfe0c57c3f3121c1d132fc5f9adffb84f4354897))
-* added preferences screen ([982bfac](https://github.com/amwebexpert/etoolbox/commit/982bfacaa612673bf6b36e05e83b6554d62d48fd))
-* added preferences screen ([7dabb33](https://github.com/amwebexpert/etoolbox/commit/7dabb3364ad902e34d0947a3ebf504289e3ba7ce))
-* allow conversion of any file into Base64 ([b1c2e4c](https://github.com/amwebexpert/etoolbox/commit/b1c2e4cb3d13b1bb19150442dfc01f26edf02dec))
-* CSV Parser Papaparse implementation ([a42ad06](https://github.com/amwebexpert/etoolbox/commit/a42ad0605a39a51b2263ad543a9084cad0055738))
-* named colors ([1e81036](https://github.com/amwebexpert/etoolbox/commit/1e81036d1d90bcfb00267a2499023704ce5388df))
-* starting color codes screen ([9682a1e](https://github.com/amwebexpert/etoolbox/commit/9682a1ebb00741e2279d998aeaf3e9f78d5b034b))
-* transform JSON to JS obj code ([05e0bea](https://github.com/amwebexpert/etoolbox/commit/05e0beaf1c142c637cbd74c56b368e9f49d74bca))
+* **opfs:** add OPFS Explorer screen ([#167](https://github.com/amwebexpert/etoolbox/issues/167)) ([1360ae0](https://github.com/amwebexpert/etoolbox/commit/1360ae0424969233bf79fe26446773d48cd2d918))
+# [4.12.0](https://github.com/amwebexpert/etoolbox/compare/v4.11.0...v4.12.0) (2026-09-19)
+
+
+### Features
+
+* **markdown:** export as pdf ([#164](https://github.com/amwebexpert/etoolbox/issues/164)) ([67dca41](https://github.com/amwebexpert/etoolbox/commit/67dca41dd886f1a5e4dbccda11290fa9ec339681))
+# [4.11.0](https://github.com/amwebexpert/etoolbox/compare/v4.10.0...v4.11.0) (2026-09-13)
+
+
+### Features
+
+* **favorite:** pin/favorite tools feature & AI orchestrator setup ([#152](https://github.com/amwebexpert/etoolbox/issues/152)) ([44b5d70](https://github.com/amwebexpert/etoolbox/commit/44b5d70a1809b09b63a9166228a75ac9fc99c3c9)), closes [#154](https://github.com/amwebexpert/etoolbox/issues/154) [#153](https://github.com/amwebexpert/etoolbox/issues/153) [#155](https://github.com/amwebexpert/etoolbox/issues/155) [#156](https://github.com/amwebexpert/etoolbox/issues/156) [#156](https://github.com/amwebexpert/etoolbox/issues/156) [#155](https://github.com/amwebexpert/etoolbox/issues/155) [#156](https://github.com/amwebexpert/etoolbox/issues/156) [#155](https://github.com/amwebexpert/etoolbox/issues/155) [#156](https://github.com/amwebexpert/etoolbox/issues/156) [#155](https://github.com/amwebexpert/etoolbox/issues/155) [#153](https://github.com/amwebexpert/etoolbox/issues/153) [#156](https://github.com/amwebexpert/etoolbox/issues/156)
+# [4.10.0](https://github.com/amwebexpert/etoolbox/compare/v4.9.1...v4.10.0) (2026-09-07)
+
+
+### Features
+
+* markdown editor ([#149](https://github.com/amwebexpert/etoolbox/issues/149)) ([68de735](https://github.com/amwebexpert/etoolbox/commit/68de7357aabca6c6381c7114ccd6a8d00222f485)), closes [#146](https://github.com/amwebexpert/etoolbox/issues/146) [#147](https://github.com/amwebexpert/etoolbox/issues/147) [#148](https://github.com/amwebexpert/etoolbox/issues/148)
+## [4.9.1](https://github.com/amwebexpert/etoolbox/compare/v4.9.0...v4.9.1) (2026-09-06)
 
 
 ### Bug Fixes
 
-* copy button size ([bc8754b](https://github.com/amwebexpert/etoolbox/commit/bc8754bfb2462267dcca79dde14a62850499d34b))
-* lazy loading suspense fixed ([4eae7f8](https://github.com/amwebexpert/etoolbox/commit/4eae7f8c3ca6b45570b7c7bcb906b35c5b1535fa))
-* localStorage issue ([b12b545](https://github.com/amwebexpert/etoolbox/commit/b12b545df54d50dc69feb05c8f77ed72076338a8))
-* repaired about click on app icon ([4b0a1e5](https://github.com/amwebexpert/etoolbox/commit/4b0a1e5bd3bb7845f1f54062bea32f455467236a))
-* reset current page on filter change ([8acd19d](https://github.com/amwebexpert/etoolbox/commit/8acd19d57f144233d26da28f0bc922501ecfa324))
-* timezone example with date-fns ([471c492](https://github.com/amwebexpert/etoolbox/commit/471c49248952763daa38c4946a6784172512c546))
-
-### [1.14.1](https://github.com/amwebexpert/etoolbox/compare/v1.14.0...v1.14.1) (2021-08-30)
+* **version:** ai orchestrator and webapp version ([#143](https://github.com/amwebexpert/etoolbox/issues/143)) ([23bdaf3](https://github.com/amwebexpert/etoolbox/commit/23bdaf324b495a36b499a543c74f1f8b398b2a96))
+# [4.9.0](https://github.com/amwebexpert/etoolbox/compare/v4.8.0...v4.9.0) (2026-09-06)
 
 
 ### Bug Fixes
 
-* timezone example with date-fns ([471c492](https://github.com/amwebexpert/etoolbox/commit/471c49248952763daa38c4946a6784172512c546))
-
-## [1.14.0](https://github.com/amwebexpert/etoolbox/compare/v1.13.0...v1.14.0) (2021-08-28)
+* **ci:** skip habit-hooks in pre-commit on CI ([#141](https://github.com/amwebexpert/etoolbox/issues/141)) ([7aabe40](https://github.com/amwebexpert/etoolbox/commit/7aabe402016937a3f75c06ae750ff5fc68e02b9e))
 
 
 ### Features
 
-* added epoch + date + time utilities ([02143ef](https://github.com/amwebexpert/etoolbox/commit/02143ef07622bc6801d175aed6335035abb8dbc6))
-* added epoch + date + time utilities ([cd06a9c](https://github.com/amwebexpert/etoolbox/commit/cd06a9c43da3957dd7e9a94e7d92ca72e246805c))
-
-## [1.13.0](https://github.com/amwebexpert/etoolbox/compare/v1.12.1...v1.13.0) (2021-08-22)
+* **markdown:** integrate react-markdown-composer ([#139](https://github.com/amwebexpert/etoolbox/issues/139)) ([929a6e0](https://github.com/amwebexpert/etoolbox/commit/929a6e0c05b847ccb905c32ed241bd4a7b51cfb5))
+# [4.8.0](https://github.com/amwebexpert/etoolbox/compare/v4.7.0...v4.8.0) (2026-06-14)
 
 
 ### Features
 
-* allow conversion of any file into Base64 ([b1c2e4c](https://github.com/amwebexpert/etoolbox/commit/b1c2e4cb3d13b1bb19150442dfc01f26edf02dec))
-
-### [1.12.1](https://github.com/amwebexpert/etoolbox/compare/v1.12.0...v1.12.1) (2021-08-22)
-
-## [1.12.0](https://github.com/amwebexpert/etoolbox/compare/v1.9.1...v1.12.0) (2021-08-22)
+* multi-theming logos ([#128](https://github.com/amwebexpert/etoolbox/issues/128)) ([e649c78](https://github.com/amwebexpert/etoolbox/commit/e649c786df82336676359759f01dd405899bee36))
 
 
-### Features
 
-* added colors family filter ([babed98](https://github.com/amwebexpert/etoolbox/commit/babed9811d42bd7207db059227f8f6d30cbdc3f9))
-* added colors family filter ([5b8a92b](https://github.com/amwebexpert/etoolbox/commit/5b8a92bab963e294ca075a182013ddef89a3e8ce))
-* added pagination hook ([52446e5](https://github.com/amwebexpert/etoolbox/commit/52446e591cb1e551aeb122cc4153b592595e6113))
-* added pagination hook ([0c7ed2b](https://github.com/amwebexpert/etoolbox/commit/0c7ed2b5f1ce1a2977e0aa32d90a8a9fe9d8f6ba))
-* named colors ([1e81036](https://github.com/amwebexpert/etoolbox/commit/1e81036d1d90bcfb00267a2499023704ce5388df))
-* starting color codes screen ([9682a1e](https://github.com/amwebexpert/etoolbox/commit/9682a1ebb00741e2279d998aeaf3e9f78d5b034b))
-* transform JSON to JS obj code ([05e0bea](https://github.com/amwebexpert/etoolbox/commit/05e0beaf1c142c637cbd74c56b368e9f49d74bca))
-
-## [1.11.0](https://github.com/amwebexpert/etoolbox/compare/v1.10.0...v1.11.0) (2021-07-25)
-
-
-### Features
-
-* added colors family filter ([babed98](https://github.com/amwebexpert/etoolbox/commit/babed9811d42bd7207db059227f8f6d30cbdc3f9))
-* added colors family filter ([5b8a92b](https://github.com/amwebexpert/etoolbox/commit/5b8a92bab963e294ca075a182013ddef89a3e8ce))
-* added pagination hook ([52446e5](https://github.com/amwebexpert/etoolbox/commit/52446e591cb1e551aeb122cc4153b592595e6113))
-* added pagination hook ([0c7ed2b](https://github.com/amwebexpert/etoolbox/commit/0c7ed2b5f1ce1a2977e0aa32d90a8a9fe9d8f6ba))
-
-## 1.10.0 (2021-07-13)
-
-
-### Features
-
-* 1st version of js to json ([6aac1ed](https://github.com/amwebexpert/etoolbox/commit/6aac1edb599b8ee4bbdf5eff0d670fba57d3ff36))
-* 1st version of js to json ([96a737d](https://github.com/amwebexpert/etoolbox/commit/96a737d652d6779dde00dfa00819be367f71f742))
-* ability to flip encoded value ([38255ed](https://github.com/amwebexpert/etoolbox/commit/38255edbdb3a072daa46c230b722cccecbb8654b))
-* added lists filtering pagination ([4d7e4d4](https://github.com/amwebexpert/etoolbox/commit/4d7e4d46f3c79d334c63b41442448b348de0a996))
-* added preferences screen ([bfe0c57](https://github.com/amwebexpert/etoolbox/commit/bfe0c57c3f3121c1d132fc5f9adffb84f4354897))
-* added preferences screen ([982bfac](https://github.com/amwebexpert/etoolbox/commit/982bfacaa612673bf6b36e05e83b6554d62d48fd))
-* added preferences screen ([7dabb33](https://github.com/amwebexpert/etoolbox/commit/7dabb3364ad902e34d0947a3ebf504289e3ba7ce))
-* named colors ([1e81036](https://github.com/amwebexpert/etoolbox/commit/1e81036d1d90bcfb00267a2499023704ce5388df))
-* starting color codes screen ([9682a1e](https://github.com/amwebexpert/etoolbox/commit/9682a1ebb00741e2279d998aeaf3e9f78d5b034b))
-
-
-### Bug Fixes
-
-* lazy loading suspense fixed ([4eae7f8](https://github.com/amwebexpert/etoolbox/commit/4eae7f8c3ca6b45570b7c7bcb906b35c5b1535fa))
-* localStorage issue ([b12b545](https://github.com/amwebexpert/etoolbox/commit/b12b545df54d50dc69feb05c8f77ed72076338a8))
-* repaired about click on app icon ([4b0a1e5](https://github.com/amwebexpert/etoolbox/commit/4b0a1e5bd3bb7845f1f54062bea32f455467236a))
-* reset current page on filter change ([8acd19d](https://github.com/amwebexpert/etoolbox/commit/8acd19d57f144233d26da28f0bc922501ecfa324))
-
-### [1.9.1](https://github.com/amwebexpert/etoolbox/compare/v1.9.0...v1.9.1) (2021-07-11)
-
-
-### Bug Fixes
-
-* lazy loading suspense fixed ([4eae7f8](https://github.com/amwebexpert/etoolbox/commit/4eae7f8c3ca6b45570b7c7bcb906b35c5b1535fa))
-
-## 1.9.0 (2021-07-02)
-
-
-### Features
-
-* 1st version of js to json ([6aac1ed](https://github.com/amwebexpert/etoolbox/commit/6aac1edb599b8ee4bbdf5eff0d670fba57d3ff36))
-* 1st version of js to json ([96a737d](https://github.com/amwebexpert/etoolbox/commit/96a737d652d6779dde00dfa00819be367f71f742))
-* ability to flip encoded value ([38255ed](https://github.com/amwebexpert/etoolbox/commit/38255edbdb3a072daa46c230b722cccecbb8654b))
-* added lists filtering pagination ([4d7e4d4](https://github.com/amwebexpert/etoolbox/commit/4d7e4d46f3c79d334c63b41442448b348de0a996))
-* added preferences screen ([bfe0c57](https://github.com/amwebexpert/etoolbox/commit/bfe0c57c3f3121c1d132fc5f9adffb84f4354897))
-* added preferences screen ([982bfac](https://github.com/amwebexpert/etoolbox/commit/982bfacaa612673bf6b36e05e83b6554d62d48fd))
-* added preferences screen ([7dabb33](https://github.com/amwebexpert/etoolbox/commit/7dabb3364ad902e34d0947a3ebf504289e3ba7ce))
-
-
-### Bug Fixes
-
-* localStorage issue ([b12b545](https://github.com/amwebexpert/etoolbox/commit/b12b545df54d50dc69feb05c8f77ed72076338a8))
-* repaired about click on app icon ([4b0a1e5](https://github.com/amwebexpert/etoolbox/commit/4b0a1e5bd3bb7845f1f54062bea32f455467236a))
-* reset current page on filter change ([8acd19d](https://github.com/amwebexpert/etoolbox/commit/8acd19d57f144233d26da28f0bc922501ecfa324))

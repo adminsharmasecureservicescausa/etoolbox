@@ -1,0 +1,20 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "project": ["src/**/*.{ts,tsx}", ".claude/hooks/**/*.ts"],
+  "rules": {
+    "exports": "warn",
+    "types": "warn"
+  },
+  "ignore": [".claude/**", "src/stubs/util.ts", "src/stubs/fs.ts"],
+  "ignoreDependencies": [
+    "buffer",
+    "path-browserify",
+    "querystring-es3",
+    "stream-browserify",
+    "string_decoder",
+    "url",
+    "@ai-hero/sandcastle",
+    "@testing-library/dom",
+    "@testing-library/react"
+  ]
+}

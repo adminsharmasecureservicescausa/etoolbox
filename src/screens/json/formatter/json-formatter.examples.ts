@@ -1,0 +1,113 @@
+import type { ReactJsonViewConfig } from "./json-formatter.types";
+
+export const DEFAULT_CONFIG: ReactJsonViewConfig = {
+  theme: "monokai",
+  iconStyle: "triangle",
+  indentWidth: 4,
+  collapsed: 1,
+  displayDataTypes: true,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 0,
+  groupArraysAfterLength: 100,
+  sortKeys: false,
+};
+
+export const MINIMAL_CONFIG: ReactJsonViewConfig = {
+  theme: "rjv-default",
+  iconStyle: "circle",
+  indentWidth: 2,
+  collapsed: false,
+  displayDataTypes: false,
+  displayObjectSize: false,
+  enableClipboard: true,
+  quotesOnKeys: false,
+  collapseStringsAfterLength: 100,
+  groupArraysAfterLength: 100,
+  sortKeys: false,
+};
+
+export const DEVELOPER_CONFIG: ReactJsonViewConfig = {
+  theme: "monokai",
+  iconStyle: "triangle",
+  indentWidth: 4,
+  collapsed: false,
+  displayDataTypes: true,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 0,
+  groupArraysAfterLength: 100,
+  sortKeys: true,
+};
+
+export const PRESENTATION_CONFIG: ReactJsonViewConfig = {
+  theme: "bright",
+  iconStyle: "square",
+  indentWidth: 4,
+  collapsed: 2,
+  displayDataTypes: false,
+  displayObjectSize: true,
+  enableClipboard: false,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 50,
+  groupArraysAfterLength: 100,
+  sortKeys: true,
+};
+
+export const DARK_MODE_CONFIG: ReactJsonViewConfig = {
+  theme: "ocean",
+  iconStyle: "triangle",
+  indentWidth: 4,
+  collapsed: 1,
+  displayDataTypes: true,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 0,
+  groupArraysAfterLength: 100,
+  sortKeys: false,
+};
+
+export const LIGHT_MODE_CONFIG: ReactJsonViewConfig = {
+  theme: "google",
+  iconStyle: "circle",
+  indentWidth: 4,
+  collapsed: 1,
+  displayDataTypes: true,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 0,
+  groupArraysAfterLength: 100,
+  sortKeys: false,
+};
+
+export const COMPACT_CONFIG: ReactJsonViewConfig = {
+  theme: "grayscale",
+  iconStyle: "circle",
+  indentWidth: 2,
+  collapsed: 2,
+  displayDataTypes: false,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: false,
+  collapseStringsAfterLength: 30,
+  groupArraysAfterLength: 50,
+  sortKeys: false,
+};
+
+export const API_DOC_CONFIG: ReactJsonViewConfig = {
+  theme: "solarized",
+  iconStyle: "triangle",
+  indentWidth: 4,
+  collapsed: 1,
+  displayDataTypes: true,
+  displayObjectSize: true,
+  enableClipboard: true,
+  quotesOnKeys: true,
+  collapseStringsAfterLength: 0,
+  groupArraysAfterLength: 100,
+  sortKeys: true,
+};

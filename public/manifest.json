@@ -1,6 +1,9 @@
 {
   "short_name": "Web Toolbox",
   "name": "Web Toolbox - Collection of web developer utilities",
+  "description": "Open source collection of web developer utilities",
+  "lang": "en",
+  "dir": "ltr",
   "icons": [
     {
       "src": "favicon.ico",
@@ -19,7 +22,10 @@
     }
   ],
   "start_url": ".",
+  "scope": "/",
+  "orientation": "any",
   "display": "standalone",
   "theme_color": "#000000",
-  "background_color": "#ffffff"
+  "background_color": "#000000",
+  "categories": ["productivity", "utilities", "developer tools"]
 }
